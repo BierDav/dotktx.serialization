@@ -1,0 +1,13 @@
+<Project Sdk="DotKt.Sdk">
+  <!-- Runs the json test program against the packed libraries. The compiler plugin must come from the
+       packages (DotKtX.Serialization.Core's buildTransitive props, through Json's dependency), so this
+       project references neither the source projects nor eng/SerializationCompilerPlugin.targets. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <DotKtKotcOptions>-opt-in=kotlinx.serialization.ExperimentalSerializationApi</DotKtKotcOptions>
+  </PropertyGroup>
+  <ItemGroup>
+    <KotlinCompile Include="../json/Main.kt" />
+    <PackageReference Include="DotKtX.Serialization.Json" Version="[$(DotKtXSerializationVersion)]" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+<Project Sdk="DotKt.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <DotKtKotcOptions>-opt-in=kotlinx.serialization.ExperimentalSerializationApi</DotKtKotcOptions>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/DotKtX.Serialization.Core/DotKtX.Serialization.Core.ktproj" />
+    <ProjectReference Include="../../src/DotKtX.Serialization.Json/DotKtX.Serialization.Json.ktproj" />
+  </ItemGroup>
+</Project>

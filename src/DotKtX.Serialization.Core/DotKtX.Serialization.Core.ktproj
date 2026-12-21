@@ -1,0 +1,28 @@
+<Project Sdk="DotKt.Sdk.Mpp">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <AssemblyName>DotKtX.Serialization.Core</AssemblyName>
+    <PackageId>DotKtX.Serialization.Core</PackageId>
+    <IsPackable>true</IsPackable>
+    <Version>$(DotKtXSerializationVersion)+$(KotlinxSerializationVersion)</Version>
+    <Authors>yutaka,JetBrains</Authors>
+    <Description>CLR port of kotlinx.serialization core $(KotlinxSerializationVersion) for DotKt, bundling the Kotlin serialization compiler plugin.</Description>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <DotKtKotcOptions>-Xreturn-value-checker=full -opt-in=kotlin.ExperimentalMultiplatform -opt-in=kotlin.ExperimentalSubclassOptIn -opt-in=kotlinx.serialization.InternalSerializationApi -opt-in=kotlinx.serialization.SealedSerializationApi</DotKtKotcOptions>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <DotKtCommon Include="commonMain/kotlin/**/*.kt" />
+  </ItemGroup>
+
+  <Import Project="../../eng/SerializationCompilerPlugin.targets" />
+
+  <ItemGroup>
+    <!-- Consumers (including those of Json) run the plugin from this package. -->
+    <None Include="$(SerializationCompilerPluginPath)" Pack="true" PackagePath="tools/" />
+    <None Include="build/DotKtX.Serialization.Core.props" Pack="true" PackagePath="buildTransitive/" />
+    <None Include="../../LICENSE.txt" Pack="true" PackagePath="/" />
+    <None Include="../../NOTICE.txt" Pack="true" PackagePath="/" />
+    <None Include="../../THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

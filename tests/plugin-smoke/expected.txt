@@ -1,0 +1,14 @@
+descriptor: User
+elements: [name, age, mail, tags, address]
+optional: True
+encode: {name="Ann",age=30,mail=null,tags=["a","b"],address={city="Tokyo",zip=100}}
+generic: {value=7}
+object: Marker
+sealed: {type="rect",value={w=2,h=3}}
+enum descriptor: verde
+enum: {color=verde,name=null}
+lookup by KClass: User
+decode: User(name=Bob, age=41, email=null, tags=[x], address=Address(city=Osaka, zip=5))
+decode enum: Paint(color=GREEN, name=null)
+missing field: [city]
+OK

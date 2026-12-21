@@ -1,0 +1,6 @@
+<Project>
+  <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.targets', '$(MSBuildThisFileDirectory)../'))" />
+  <!-- Tests consume the library by ProjectReference, so register the plugin the way the package's buildTransitive props does.
+       package-smoke gets the plugin from the packages instead. -->
+  <Import Project="../eng/SerializationCompilerPlugin.targets" Condition="'$(MSBuildProjectName)' != 'package-smoke'" />
+</Project>

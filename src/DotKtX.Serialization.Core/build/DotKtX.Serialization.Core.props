@@ -1,0 +1,6 @@
+<Project>
+  <!-- Run the bundled kotlinx.serialization compiler plugin in every project that sees this package. -->
+  <ItemGroup>
+    <DotKtCompilerPlugin Include="$(MSBuildThisFileDirectory)../tools/kotlin-serialization-compiler-plugin-embeddable-2.4.21.jar" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,62 @@
+PASS encode data class
+PASS decode data class
+PASS reified encodeToString
+PASS reified decodeFromString
+PASS list of objects
+PASS decode list
+PASS nullable null
+PASS encodeDefaults
+PASS omit defaults
+PASS enum
+PASS decode enum
+PASS sealed class
+PASS decode sealed class
+PASS JsonClassDiscriminator
+PASS decode JsonClassDiscriminator
+PASS classDiscriminator config
+PASS generic class
+PASS generic nested
+PASS decode generic
+PASS numbers
+PASS decode numbers
+PASS maps
+PASS decode maps
+PASS string escaping
+PASS decode escaping
+PASS ignoreUnknownKeys
+PASS unknown key error
+PASS missing field error
+PASS isLenient
+PASS coerceInputValues
+PASS prettyPrint
+PASS JsonNames
+PASS Transient
+PASS value class
+PASS decode value class
+PASS object
+PASS custom serializer
+PASS decode custom serializer
+PASS contextual
+PASS open polymorphism
+PASS decode open polymorphism
+PASS JsonTransformingSerializer
+PASS JsonContentPolymorphicSerializer
+PASS parseToJsonElement
+PASS JsonElement int
+PASS buildJsonObject
+PASS encodeToJsonElement
+PASS decodeFromJsonElement
+PASS serializer<List<User?>>
+PASS malformed input
+PASS double spelling
+PASS float spelling
+PASS special floats
+PASS decode special floats
+PASS boolean map key
+PASS double map key
+PASS JsonPrimitive(true).content
+PASS JsonPrimitive(true).boolean
+PASS JsonPrimitive(2.0)
+PASS tree encode
+PASS decode double roundtrip
+ALL PASS
