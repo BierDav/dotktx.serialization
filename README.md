@@ -1,12 +1,12 @@
 # DotKtX.Serialization
 
 A CLR port of `kotlinx.serialization` **1.13.0** (core and JSON) for DotKt, built from Kotlin MPP sources
-with `DotKt.Sdk.Mpp` **0.9.41-rc2**. It is the first DotKtX port that relies on DotKt compiler-plugin support
+with `DotKt.Sdk.Mpp` **0.9.41**. It is the first DotKtX port that relies on DotKt compiler-plugin support
 (`DotKtCompilerPlugin`, available since 0.9.27): `@Serializable` classes are processed by the stock Kotlin
 serialization compiler plugin running inside kotc.
 
 As upstream publishes `kotlinx-serialization-core` and `kotlinx-serialization-json` from one repository,
-this repository produces two packages with one shared version (`0.1.0-rc2+1.13.0`, experimental):
+this repository produces two packages with one shared version (`0.1.0+1.13.0`, experimental):
 
 | Package (= assembly) | Upstream module | Contents |
 |---|---|---|
@@ -17,7 +17,7 @@ The Kotlin packages remain `kotlinx.serialization` and `kotlinx.serialization.js
 reference is enough:
 
 ```xml
-<PackageReference Include="DotKtX.Serialization.Json" Version="0.1.0-rc2" />
+<PackageReference Include="DotKtX.Serialization.Json" Version="0.1.0" />
 ```
 
 Core's `buildTransitive` props register the bundled compiler plugin, so every project that sees Core
