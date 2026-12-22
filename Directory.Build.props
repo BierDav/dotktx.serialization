@@ -9,7 +9,7 @@
     <PackageOutputPath>$(MSBuildThisFileDirectory)artifacts/packages/</PackageOutputPath>
 
     <!-- Core and Json ship together under one version; the build metadata names the upstream release. -->
-    <DotKtXSerializationVersion>0.1.1-bierdav.0</DotKtXSerializationVersion>
+    <DotKtXSerializationVersion>0.1.1-bierdav.1</DotKtXSerializationVersion>
     <KotlinxSerializationVersion>1.13.0</KotlinxSerializationVersion>
   </PropertyGroup>
 </Project>
